@@ -5,4 +5,5 @@
 #         Day = "day1", ManagedBy = "terraform"
 provider "zaurerm" {
   features {}
+  resourc_provider_registration = "none"
 }
