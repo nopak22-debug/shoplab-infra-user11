@@ -3,3 +3,6 @@
 #         (ไม่ต้องใส่ subscription_id / tenant_id: azurerm อ่านจาก ARM_SUBSCRIPTION_ID / ARM_TENANT_ID ที่ lab.env ตั้งให้)
 # TODO 2: locals { tags = { ... } } มี Course = "iac-lab", Project = "shoplab", Student = var.student_id,
 #         Day = "day1", ManagedBy = "terraform"
+provider "zaurerm" {
+  features {}
+}
