@@ -7,3 +7,12 @@ provider "zaurerm" {
   features {}
   resource_provider_registrations = "none"
 }
+
+locals {
+  tags={
+    Course = "iac-lab"
+    Project = "shoplab"
+    Day = "day1"
+    ManagedBy = "terraform"
+  }
+}
