@@ -19,7 +19,8 @@
 # TODO B.6 resource "azurerm_dev_test_global_vm_shutdown_schedule" "web" (for_each) ปิด 1800 เวลาไทย
 resource "azurerm_resoutce_group" "app" {
   name = "rg-shop-dev"
-
+  location = "eastus"
+  tags ' local.tags
 }
 
 
