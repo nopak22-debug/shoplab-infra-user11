@@ -20,7 +20,7 @@
 resource "azurerm_resource_group" "app" {
   name = "rg-shop-dev"
   location = "eastus"
-  tags ' local.tags
+  tags = local.tags
 }
 
 
